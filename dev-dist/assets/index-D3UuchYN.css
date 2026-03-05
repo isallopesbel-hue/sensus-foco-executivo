@@ -543,7 +543,7 @@ video {
     --input: 40 10% 85%;
     --ring: 43 74% 49%; /* Gold focus ring */
 
-    --radius: 0.375rem; /* Slightly sharper corners for a serious look */
+    --radius: 0.375rem;
 
     --sidebar-background: 40 33% 96%;
     --sidebar-foreground: 0 0% 15%;
@@ -553,6 +553,46 @@ video {
     --sidebar-accent-foreground: 0 0% 10%;
     --sidebar-border: 40 10% 85%;
     --sidebar-ring: 43 74% 49%;
+  }
+
+.dark {
+    /* Premium Executive Theme - Dark Mode */
+    --background: 0 0% 8%; /* Very deep gray */
+    --foreground: 40 33% 98%;
+
+    --card: 0 0% 11%;
+    --card-foreground: 40 33% 98%;
+
+    --popover: 0 0% 11%;
+    --popover-foreground: 40 33% 98%;
+
+    --primary: 40 33% 98%;
+    --primary-foreground: 0 0% 10%;
+
+    --secondary: 0 0% 15%;
+    --secondary-foreground: 40 33% 98%;
+
+    --muted: 0 0% 15%;
+    --muted-foreground: 0 0% 65%;
+
+    --accent: 43 74% 55%; /* Brighter Gold for dark mode contrast */
+    --accent-foreground: 0 0% 10%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 0 0% 18%;
+    --input: 0 0% 18%;
+    --ring: 43 74% 55%;
+
+    --sidebar-background: 0 0% 10%;
+    --sidebar-foreground: 40 33% 98%;
+    --sidebar-primary: 43 74% 55%;
+    --sidebar-primary-foreground: 0 0% 10%;
+    --sidebar-accent: 0 0% 16%;
+    --sidebar-accent-foreground: 40 33% 98%;
+    --sidebar-border: 0 0% 18%;
+    --sidebar-ring: 43 74% 55%;
   }
 
 body {
@@ -1148,6 +1188,10 @@ section[aria-label='Notifications alt+T'] {
   visibility: hidden;
 }
 
+.static{
+  position: static;
+}
+
 .fixed{
   position: fixed;
 }
@@ -1198,6 +1242,10 @@ section[aria-label='Notifications alt+T'] {
   bottom: 0px;
 }
 
+.bottom-16{
+  bottom: 4rem;
+}
+
 .bottom-3{
   bottom: 0.75rem;
 }
@@ -1208,6 +1256,10 @@ section[aria-label='Notifications alt+T'] {
 
 .left-1\/2{
   left: 50%;
+}
+
+.left-16{
+  left: 4rem;
 }
 
 .left-2{
@@ -1226,6 +1278,10 @@ section[aria-label='Notifications alt+T'] {
   right: 0.25rem;
 }
 
+.right-16{
+  right: 4rem;
+}
+
 .right-2{
   right: 0.5rem;
 }
@@ -1236,6 +1292,10 @@ section[aria-label='Notifications alt+T'] {
 
 .right-4{
   right: 1rem;
+}
+
+.right-6{
+  right: 1.5rem;
 }
 
 .top-0{
@@ -1260,6 +1320,10 @@ section[aria-label='Notifications alt+T'] {
 
 .top-4{
   top: 1rem;
+}
+
+.top-6{
+  top: 1.5rem;
 }
 
 .top-\[1px\]{
@@ -1330,6 +1394,10 @@ section[aria-label='Notifications alt+T'] {
 .my-1{
   margin-top: 0.25rem;
   margin-bottom: 0.25rem;
+}
+
+.-ml-0{
+  margin-left: -0px;
 }
 
 .-ml-2{
@@ -1570,8 +1638,8 @@ section[aria-label='Notifications alt+T'] {
   min-height: 0px;
 }
 
-.min-h-\[120px\]{
-  min-height: 120px;
+.min-h-\[100px\]{
+  min-height: 100px;
 }
 
 .min-h-\[80px\]{
@@ -1752,6 +1820,10 @@ section[aria-label='Notifications alt+T'] {
   max-width: 64rem;
 }
 
+.max-w-6xl{
+  max-width: 72rem;
+}
+
 .max-w-\[--skeleton-width\]{
   max-width: var(--skeleton-width);
 }
@@ -1769,8 +1841,8 @@ section[aria-label='Notifications alt+T'] {
   max-width: max-content;
 }
 
-.max-w-md{
-  max-width: 28rem;
+.max-w-sm{
+  max-width: 24rem;
 }
 
 .flex-1{
@@ -1864,6 +1936,11 @@ section[aria-label='Notifications alt+T'] {
   transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
 }
 
+.rotate-0{
+  --tw-rotate: 0deg;
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
+}
+
 .rotate-45{
   --tw-rotate: 45deg;
   transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
@@ -1874,8 +1951,24 @@ section[aria-label='Notifications alt+T'] {
   transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
 }
 
+.scale-0{
+  --tw-scale-x: 0;
+  --tw-scale-y: 0;
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
+}
+
+.scale-100{
+  --tw-scale-x: 1;
+  --tw-scale-y: 1;
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
+}
+
 .transform{
   transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
+}
+
+.transform-none{
+  transform: none;
 }
 
 @keyframes pulse{
@@ -2002,6 +2095,10 @@ section[aria-label='Notifications alt+T'] {
   gap: 1.5rem;
 }
 
+.gap-8{
+  gap: 2rem;
+}
+
 .space-x-1 > :not([hidden]) ~ :not([hidden]){
   --tw-space-x-reverse: 0;
   margin-right: calc(0.25rem * var(--tw-space-x-reverse));
@@ -2036,12 +2133,6 @@ section[aria-label='Notifications alt+T'] {
   --tw-space-y-reverse: 0;
   margin-top: calc(1rem * calc(1 - var(--tw-space-y-reverse)));
   margin-bottom: calc(1rem * var(--tw-space-y-reverse));
-}
-
-.space-y-5 > :not([hidden]) ~ :not([hidden]){
-  --tw-space-y-reverse: 0;
-  margin-top: calc(1.25rem * calc(1 - var(--tw-space-y-reverse)));
-  margin-bottom: calc(1.25rem * var(--tw-space-y-reverse));
 }
 
 .space-y-6 > :not([hidden]) ~ :not([hidden]){
@@ -2088,6 +2179,10 @@ section[aria-label='Notifications alt+T'] {
 
 .break-words{
   overflow-wrap: break-word;
+}
+
+.rounded{
+  border-radius: 0.25rem;
 }
 
 .rounded-2xl{
@@ -2202,12 +2297,16 @@ section[aria-label='Notifications alt+T'] {
   border-color: var(--color-border);
 }
 
-.border-accent\/30{
-  border-color: hsl(var(--accent) / 0.3);
+.border-accent{
+  border-color: hsl(var(--accent));
 }
 
 .border-border{
   border-color: hsl(var(--border));
+}
+
+.border-border\/30{
+  border-color: hsl(var(--border) / 0.3);
 }
 
 .border-border\/40{
@@ -2234,12 +2333,12 @@ section[aria-label='Notifications alt+T'] {
   border-color: hsl(var(--input));
 }
 
-.border-muted{
-  border-color: hsl(var(--muted));
-}
-
 .border-primary{
   border-color: hsl(var(--primary));
+}
+
+.border-primary\/10{
+  border-color: hsl(var(--primary) / 0.1);
 }
 
 .border-sidebar-border{
@@ -2270,6 +2369,10 @@ section[aria-label='Notifications alt+T'] {
   background-color: hsl(var(--background));
 }
 
+.bg-background\/50{
+  background-color: hsl(var(--background) / 0.5);
+}
+
 .bg-background\/95{
   background-color: hsl(var(--background) / 0.95);
 }
@@ -2284,6 +2387,10 @@ section[aria-label='Notifications alt+T'] {
 
 .bg-card{
   background-color: hsl(var(--card));
+}
+
+.bg-card\/50{
+  background-color: hsl(var(--card) / 0.5);
 }
 
 .bg-destructive{
@@ -2312,8 +2419,12 @@ section[aria-label='Notifications alt+T'] {
   background-color: hsl(var(--muted) / 0.1);
 }
 
-.bg-muted\/30{
-  background-color: hsl(var(--muted) / 0.3);
+.bg-muted\/20{
+  background-color: hsl(var(--muted) / 0.2);
+}
+
+.bg-muted\/5{
+  background-color: hsl(var(--muted) / 0.05);
 }
 
 .bg-muted\/50{
@@ -2326,6 +2437,10 @@ section[aria-label='Notifications alt+T'] {
 
 .bg-primary{
   background-color: hsl(var(--primary));
+}
+
+.bg-primary\/20{
+  background-color: hsl(var(--primary) / 0.2);
 }
 
 .bg-primary\/5{
@@ -2367,6 +2482,12 @@ section[aria-label='Notifications alt+T'] {
   --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to);
 }
 
+.from-background\/90{
+  --tw-gradient-from: hsl(var(--background) / 0.9) var(--tw-gradient-from-position);
+  --tw-gradient-to: hsl(var(--background) / 0) var(--tw-gradient-to-position);
+  --tw-gradient-stops: var(--tw-gradient-from), var(--tw-gradient-to);
+}
+
 .from-card{
   --tw-gradient-from: hsl(var(--card)) var(--tw-gradient-from-position);
   --tw-gradient-to: hsl(var(--card) / 0) var(--tw-gradient-to-position);
@@ -2376,6 +2497,11 @@ section[aria-label='Notifications alt+T'] {
 .via-background{
   --tw-gradient-to: hsl(var(--background) / 0)  var(--tw-gradient-to-position);
   --tw-gradient-stops: var(--tw-gradient-from), hsl(var(--background)) var(--tw-gradient-via-position), var(--tw-gradient-to);
+}
+
+.via-background\/20{
+  --tw-gradient-to: hsl(var(--background) / 0)  var(--tw-gradient-to-position);
+  --tw-gradient-stops: var(--tw-gradient-from), hsl(var(--background) / 0.2) var(--tw-gradient-via-position), var(--tw-gradient-to);
 }
 
 .to-card\/50{
@@ -2388,6 +2514,11 @@ section[aria-label='Notifications alt+T'] {
 
 .fill-current{
   fill: currentColor;
+}
+
+.object-cover{
+  -o-object-fit: cover;
+     object-fit: cover;
 }
 
 .p-0{
@@ -2408,6 +2539,10 @@ section[aria-label='Notifications alt+T'] {
 
 .p-4{
   padding: 1rem;
+}
+
+.p-5{
+  padding: 1.25rem;
 }
 
 .p-6{
@@ -2527,8 +2662,8 @@ section[aria-label='Notifications alt+T'] {
   padding-bottom: 1.5rem;
 }
 
-.pb-8{
-  padding-bottom: 2rem;
+.pl-0{
+  padding-left: 0px;
 }
 
 .pl-2{
@@ -2541,6 +2676,10 @@ section[aria-label='Notifications alt+T'] {
 
 .pl-4{
   padding-left: 1rem;
+}
+
+.pl-6{
+  padding-left: 1.5rem;
 }
 
 .pl-8{
@@ -2671,6 +2810,10 @@ section[aria-label='Notifications alt+T'] {
   font-weight: 700;
 }
 
+.font-light{
+  font-weight: 300;
+}
+
 .font-medium{
   font-weight: 500;
 }
@@ -2698,6 +2841,10 @@ section[aria-label='Notifications alt+T'] {
 
 .leading-relaxed{
   line-height: 1.625;
+}
+
+.leading-tight{
+  line-height: 1.25;
 }
 
 .tracking-tight{
@@ -2815,8 +2962,16 @@ section[aria-label='Notifications alt+T'] {
   opacity: 0.7;
 }
 
+.opacity-80{
+  opacity: 0.8;
+}
+
 .opacity-90{
   opacity: 0.9;
+}
+
+.mix-blend-multiply{
+  mix-blend-mode: multiply;
 }
 
 .shadow-\[0_0_0_1px_hsl\(var\(--sidebar-border\)\)\]{
@@ -2852,6 +3007,12 @@ section[aria-label='Notifications alt+T'] {
 .shadow-sm{
   --tw-shadow: 0 1px 2px 0 rgb(0 0 0 / 0.05);
   --tw-shadow-colored: 0 1px 2px 0 var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
+}
+
+.shadow-subtle{
+  --tw-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.05), 0 1px 2px 0 rgba(0, 0, 0, 0.03);
+  --tw-shadow-colored: 0 1px 3px 0 var(--tw-shadow-color), 0 1px 2px 0 var(--tw-shadow-color);
   box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
 }
 
@@ -2894,12 +3055,22 @@ section[aria-label='Notifications alt+T'] {
   --tw-ring-offset-color: hsl(var(--background));
 }
 
+.saturate-50{
+  --tw-saturate: saturate(.5);
+  filter: var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow);
+}
+
 .filter{
   filter: var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow);
 }
 
 .backdrop-blur{
   --tw-backdrop-blur: blur(8px);
+  backdrop-filter: var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);
+}
+
+.backdrop-blur-sm{
+  --tw-backdrop-blur: blur(4px);
   backdrop-filter: var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);
 }
 
@@ -3060,11 +3231,11 @@ section[aria-label='Notifications alt+T'] {
   }
 
 .animate-fade-in {
-    animation: fade-in 0.4s ease-out;
+    animation: fade-in 0.4s ease-out forwards;
   }
 
 .animate-slide-up {
-    animation: slide-up 0.5s ease-out;
+    animation: slide-up 0.5s ease-out forwards;
   }
 
 .\[--cell-size\:2rem\]{
@@ -3171,6 +3342,10 @@ section[aria-label='Notifications alt+T'] {
   border-color: hsl(var(--accent) / 0.5);
 }
 
+.hover\:border-accent\/30:hover{
+  border-color: hsl(var(--accent) / 0.3);
+}
+
 .hover\:border-accent\/50:hover{
   border-color: hsl(var(--accent) / 0.5);
 }
@@ -3201,6 +3376,10 @@ section[aria-label='Notifications alt+T'] {
 
 .hover\:bg-muted\/50:hover{
   background-color: hsl(var(--muted) / 0.5);
+}
+
+.hover\:bg-primary\/10:hover{
+  background-color: hsl(var(--primary) / 0.1);
 }
 
 .hover\:bg-primary\/80:hover{
@@ -3329,6 +3508,10 @@ section[aria-label='Notifications alt+T'] {
   --tw-ring-offset-shadow: var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);
   --tw-ring-shadow: var(--tw-ring-inset) 0 0 0 calc(2px + var(--tw-ring-offset-width)) var(--tw-ring-color);
   box-shadow: var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow, 0 0 #0000);
+}
+
+.focus-visible\:ring-accent:focus-visible{
+  --tw-ring-color: hsl(var(--accent));
 }
 
 .focus-visible\:ring-ring:focus-visible{
@@ -4001,6 +4184,10 @@ section[aria-label='Notifications alt+T'] {
   margin-top: -2rem;
 }
 
+.group[data-collapsible="icon"] .group-data-\[collapsible\=icon\]\:block{
+  display: block;
+}
+
 .group[data-collapsible="icon"] .group-data-\[collapsible\=icon\]\:hidden{
   display: none;
 }
@@ -4129,8 +4316,40 @@ section[aria-label='Notifications alt+T'] {
   }
 }
 
+.dark\:-rotate-90:is(.dark *){
+  --tw-rotate: -90deg;
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
+}
+
+.dark\:rotate-0:is(.dark *){
+  --tw-rotate: 0deg;
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
+}
+
+.dark\:scale-0:is(.dark *){
+  --tw-scale-x: 0;
+  --tw-scale-y: 0;
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
+}
+
+.dark\:scale-100:is(.dark *){
+  --tw-scale-x: 1;
+  --tw-scale-y: 1;
+  transform: translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y));
+}
+
 .dark\:border-destructive:is(.dark *){
   border-color: hsl(var(--destructive));
+}
+
+.dark\:text-green-400:is(.dark *){
+  --tw-text-opacity: 1;
+  color: rgb(74 222 128 / var(--tw-text-opacity, 1));
+}
+
+.dark\:text-white:is(.dark *){
+  --tw-text-opacity: 1;
+  color: rgb(255 255 255 / var(--tw-text-opacity, 1));
 }
 
 @media (min-width: 640px){
@@ -4159,6 +4378,10 @@ section[aria-label='Notifications alt+T'] {
     max-width: 24rem;
   }
 
+  .sm\:basis-1\/2{
+    flex-basis: 50%;
+  }
+
   .sm\:flex-row{
     flex-direction: row;
   }
@@ -4183,6 +4406,11 @@ section[aria-label='Notifications alt+T'] {
 
   .sm\:rounded-lg{
     border-radius: var(--radius);
+  }
+
+  .sm\:px-12{
+    padding-left: 3rem;
+    padding-right: 3rem;
   }
 
   .sm\:text-left{
@@ -4218,6 +4446,10 @@ section[aria-label='Notifications alt+T'] {
 
   .md\:max-w-\[420px\]{
     max-width: 420px;
+  }
+
+  .md\:basis-1\/2{
+    flex-basis: 50%;
   }
 
   .md\:grid-cols-2{
@@ -4271,6 +4503,34 @@ section[aria-label='Notifications alt+T'] {
 }
 
 @media (min-width: 1024px){
+
+  .lg\:left-6{
+    left: 1.5rem;
+  }
+
+  .lg\:right-auto{
+    right: auto;
+  }
+
+  .lg\:block{
+    display: block;
+  }
+
+  .lg\:flex{
+    display: flex;
+  }
+
+  .lg\:hidden{
+    display: none;
+  }
+
+  .lg\:w-1\/2{
+    width: 50%;
+  }
+
+  .lg\:grid-cols-2{
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 
   .lg\:p-10{
     padding: 2.5rem;

@@ -35,7 +35,7 @@
     --input: 40 10% 85%;
     --ring: 43 74% 49%; /* Gold focus ring */
 
-    --radius: 0.375rem; /* Slightly sharper corners for a serious look */
+    --radius: 0.375rem;
 
     --sidebar-background: 40 33% 96%;
     --sidebar-foreground: 0 0% 15%;
@@ -45,6 +45,46 @@
     --sidebar-accent-foreground: 0 0% 10%;
     --sidebar-border: 40 10% 85%;
     --sidebar-ring: 43 74% 49%;
+  }
+
+  .dark {
+    /* Premium Executive Theme - Dark Mode */
+    --background: 0 0% 8%; /* Very deep gray */
+    --foreground: 40 33% 98%;
+
+    --card: 0 0% 11%;
+    --card-foreground: 40 33% 98%;
+
+    --popover: 0 0% 11%;
+    --popover-foreground: 40 33% 98%;
+
+    --primary: 40 33% 98%;
+    --primary-foreground: 0 0% 10%;
+
+    --secondary: 0 0% 15%;
+    --secondary-foreground: 40 33% 98%;
+
+    --muted: 0 0% 15%;
+    --muted-foreground: 0 0% 65%;
+
+    --accent: 43 74% 55%; /* Brighter Gold for dark mode contrast */
+    --accent-foreground: 0 0% 10%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 0 0% 18%;
+    --input: 0 0% 18%;
+    --ring: 43 74% 55%;
+
+    --sidebar-background: 0 0% 10%;
+    --sidebar-foreground: 40 33% 98%;
+    --sidebar-primary: 43 74% 55%;
+    --sidebar-primary-foreground: 0 0% 10%;
+    --sidebar-accent: 0 0% 16%;
+    --sidebar-accent-foreground: 40 33% 98%;
+    --sidebar-border: 0 0% 18%;
+    --sidebar-ring: 43 74% 55%;
   }
 
   body {
@@ -89,9 +129,9 @@
   }
 
   .animate-fade-in {
-    animation: fade-in 0.4s ease-out;
+    animation: fade-in 0.4s ease-out forwards;
   }
   .animate-slide-up {
-    animation: slide-up 0.5s ease-out;
+    animation: slide-up 0.5s ease-out forwards;
   }
 }

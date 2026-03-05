@@ -31,10 +31,10 @@ export function AppSidebar() {
   const { logout } = useAuth()
 
   return (
-    <Sidebar variant="inset">
+    <Sidebar variant="inset" collapsible="icon" className="border-r border-border/40 bg-sidebar">
       <SidebarContent>
         <SidebarGroup>
-          <SidebarGroupLabel className="text-xs uppercase tracking-wider mt-4 mb-2">
+          <SidebarGroupLabel className="text-xs uppercase tracking-wider mt-4 mb-2 opacity-70 group-data-[collapsible=icon]:opacity-0 transition-opacity">
             Navegação
           </SidebarGroupLabel>
           <SidebarGroupContent>
@@ -47,8 +47,8 @@ export function AppSidebar() {
                     tooltip={item.name}
                   >
                     <Link to={item.href}>
-                      <item.icon className="h-4 w-4" />
-                      <span>{item.name}</span>
+                      <item.icon className="h-4 w-4 shrink-0" />
+                      <span className="truncate">{item.name}</span>
                     </Link>
                   </SidebarMenuButton>
                 </SidebarMenuItem>
@@ -58,18 +58,28 @@ export function AppSidebar() {
         </SidebarGroup>
 
         <SidebarGroup className="mt-6">
-          <SidebarGroupLabel className="text-xs uppercase tracking-wider mb-2 flex items-center gap-2">
-            <History className="h-3 w-3" />
-            Histórico
+          <SidebarGroupLabel className="text-xs uppercase tracking-wider mb-2 flex items-center gap-2 opacity-70 group-data-[collapsible=icon]:opacity-0 transition-opacity">
+            <History className="h-3 w-3 shrink-0" />
+            <span className="truncate">Histórico</span>
           </SidebarGroupLabel>
           <SidebarGroupContent>
             <SidebarMenu>
               {historyMock.map((item) => (
                 <SidebarMenuItem key={item.id}>
-                  <SidebarMenuButton asChild variant="ghost" className="text-muted-foreground">
+                  <SidebarMenuButton
+                    asChild
+                    variant="ghost"
+                    className="text-muted-foreground"
+                    tooltip={item.title}
+                  >
                     <Link to={`/chat?id=${item.id}`}>
-                      <span className="truncate">{item.title}</span>
-                      <span className="ml-auto text-[10px] opacity-60">{item.date}</span>
+                      <History className="h-4 w-4 shrink-0 opacity-50 hidden group-data-[collapsible=icon]:block" />
+                      <span className="truncate group-data-[collapsible=icon]:hidden">
+                        {item.title}
+                      </span>
+                      <span className="ml-auto text-[10px] opacity-60 group-data-[collapsible=icon]:hidden">
+                        {item.date}
+                      </span>
                     </Link>
                   </SidebarMenuButton>
                 </SidebarMenuItem>
@@ -84,8 +94,9 @@ export function AppSidebar() {
             <SidebarMenuButton
               onClick={logout}
               className="text-muted-foreground hover:text-foreground"
+              tooltip="Sair da conta"
             >
-              <LogOut className="h-4 w-4" />
+              <LogOut className="h-4 w-4 shrink-0" />
               <span>Sair da conta</span>
             </SidebarMenuButton>
           </SidebarMenuItem>
